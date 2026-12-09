@@ -2,16 +2,17 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:fitsSystemWindows="true"
-    android:orientation="vertical"
-    android:padding="16dp">
+    android:orientation="vertical">
 
     <EditText
         android:id="@+id/message"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
+        android:layout_margin="16dp"
         android:contentDescription="@string/message_field"
         android:cursorVisible="false"
         android:gravity="start|top"
         android:importantForAutofill="no"
+        android:inputType="none"
         android:minLines="3" />
 </LinearLayout>

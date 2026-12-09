@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">Dialogs and notifications</string>
+    <string name="app_name">Notifications</string>
     <string name="edit_text">Edit text</string>
     <string name="send_notification">Show notification</string>
     <string name="message_field">Message</string>

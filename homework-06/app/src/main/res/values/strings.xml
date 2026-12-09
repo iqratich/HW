@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">Диалоги и оповещения</string>
+    <string name="app_name">Оповещения</string>
     <string name="edit_text">Редактировать текст</string>
     <string name="send_notification">Вызов оповещения</string>
     <string name="message_field">Сообщение</string>
