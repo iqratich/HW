@@ -43,3 +43,7 @@ ANDROID_I_WANT_MY_TCG=yes emulator -avd Homework_API_35 \
 
 В другом терминале команда `adb shell getprop sys.boot_completed`
 возвращает `1` после завершения загрузки Android.
+
+В облачной среде проверены версии Android Studio, JDK и ADB.
+Виртуальное устройство загрузилось до `sys.boot_completed=1`.
+На нём установлено и запущено приложение из задания №2.
