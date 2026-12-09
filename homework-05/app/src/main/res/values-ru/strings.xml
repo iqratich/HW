@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Пользователи</string>
+    <string name="full_name">%1$s %2$s</string>
+    <string name="location">%1$s, %2$s</string>
+    <plurals name="age">
+        <item quantity="one">%d год</item>
+        <item quantity="few">%d года</item>
+        <item quantity="many">%d лет</item>
+        <item quantity="other">%d лет</item>
+    </plurals>
+</resources>

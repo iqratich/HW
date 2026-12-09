@@ -1,0 +1,10 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/action_edit"
+        android:icon="@drawable/ic_edit"
+        android:showAsAction="ifRoom"
+        android:title="@string/edit_text" />
+    <item android:id="@+id/action_notify"
+        android:icon="@drawable/ic_send"
+        android:showAsAction="ifRoom"
+        android:title="@string/send_notification" />
+</menu>
