@@ -1,0 +1,5 @@
+<resources>
+    <dimen name="key_text_max">44sp</dimen>
+    <dimen name="display_text_max">82sp</dimen>
+    <dimen name="display_padding">24dp</dimen>
+</resources>

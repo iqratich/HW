@@ -1,0 +1,112 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+        <Button android:id="@+id/key_clear"
+            style="@style/CalcKey"
+            android:text="@string/clear"
+            android:contentDescription="@string/a11y_clear" />
+        <Button android:id="@+id/key_sign"
+            style="@style/CalcKey"
+            android:text="@string/sign"
+            android:contentDescription="@string/a11y_sign" />
+        <Button android:id="@+id/key_percent"
+            style="@style/CalcKey"
+            android:text="@string/percent"
+            android:contentDescription="@string/a11y_percent" />
+        <Button android:id="@+id/key_divide"
+            style="@style/CalcOperator"
+            android:text="@string/divide"
+            android:contentDescription="@string/a11y_divide" />
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+        <Button android:id="@+id/key_seven"
+            style="@style/CalcKey"
+            android:text="@string/seven" />
+        <Button android:id="@+id/key_eight"
+            style="@style/CalcKey"
+            android:text="@string/eight" />
+        <Button android:id="@+id/key_nine"
+            style="@style/CalcKey"
+            android:text="@string/nine" />
+        <Button android:id="@+id/key_multiply"
+            style="@style/CalcOperator"
+            android:text="@string/multiply"
+            android:contentDescription="@string/a11y_multiply" />
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+        <Button android:id="@+id/key_four"
+            style="@style/CalcKey"
+            android:text="@string/four" />
+        <Button android:id="@+id/key_five"
+            style="@style/CalcKey"
+            android:text="@string/five" />
+        <Button android:id="@+id/key_six"
+            style="@style/CalcKey"
+            android:text="@string/six" />
+        <Button android:id="@+id/key_subtract"
+            style="@style/CalcOperator"
+            android:text="@string/subtract"
+            android:contentDescription="@string/a11y_subtract" />
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+        <Button android:id="@+id/key_one"
+            style="@style/CalcKey"
+            android:text="@string/one" />
+        <Button android:id="@+id/key_two"
+            style="@style/CalcKey"
+            android:text="@string/two" />
+        <Button android:id="@+id/key_three"
+            style="@style/CalcKey"
+            android:text="@string/three" />
+        <Button android:id="@+id/key_add"
+            style="@style/CalcOperator"
+            android:text="@string/add"
+            android:contentDescription="@string/a11y_add" />
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+        <Button android:id="@+id/key_zero"
+            style="@style/CalcKey"
+            android:text="@string/zero"
+            android:layout_weight="2" />
+        <Button android:id="@+id/key_decimal"
+            style="@style/CalcKey"
+            android:text="@string/decimal"
+            android:contentDescription="@string/a11y_decimal" />
+        <Button android:id="@+id/key_equals"
+            style="@style/CalcOperator"
+            android:text="@string/equals"
+            android:contentDescription="@string/a11y_equals" />
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:id="@+id/extra_keys"
+        android:visibility="gone">
+        <Button android:id="@+id/key_backspace"
+            style="@style/CalcKey"
+            android:text="@string/backspace"
+            android:contentDescription="@string/a11y_backspace" />
+        <Button android:id="@+id/key_square"
+            style="@style/CalcKey"
+            android:text="@string/square"
+            android:contentDescription="@string/a11y_square" />
+    </LinearLayout>
+</LinearLayout>

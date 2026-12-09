@@ -1,0 +1,3 @@
+<resources>
+    <bool name="show_extra_keys">true</bool>
+</resources>

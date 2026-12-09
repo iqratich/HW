@@ -1,0 +1,5 @@
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_activated="true" android:drawable="@color/display_error" />
+    <item android:state_selected="true" android:drawable="@color/display_active" />
+    <item android:drawable="@color/frame" />
+</selector>
