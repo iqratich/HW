@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Жизненный цикл Activity</string>
+    <string name="log_button">Записать в лог</string>
+</resources>
