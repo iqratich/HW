@@ -1,0 +1,5 @@
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    style="@style/Entry"
+    android:background="@drawable/tile"
+    android:minHeight="80dp"
+    android:padding="8dp" />

@@ -1,0 +1,29 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/scroll"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+        <TextView
+            android:id="@+id/name"
+            style="@style/Entry"
+            android:layout_marginTop="24dp"
+            android:textSize="36sp" />
+        <TextView
+            android:id="@+id/days"
+            style="@style/Entry"
+            android:layout_marginTop="16dp"
+            android:textColor="#924121"
+            android:textSize="17sp" />
+        <TextView
+            android:id="@+id/meaning"
+            style="@style/Entry"
+            android:layout_marginTop="28dp"
+            android:gravity="start"
+            android:lineSpacingExtra="6dp"
+            android:textColor="#263735" />
+    </LinearLayout>
+</ScrollView>

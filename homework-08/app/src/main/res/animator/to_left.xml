@@ -1,0 +1,7 @@
+<objectAnimator xmlns:android="http://schemas.android.com/apk/res/android"
+    android:propertyName="offset"
+    android:valueType="floatType"
+    android:valueFrom="0.0"
+    android:valueTo="-1.0"
+    android:duration="320"
+    android:interpolator="@android:anim/accelerate_decelerate_interpolator" />
