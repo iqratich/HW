@@ -1,0 +1,11 @@
+<resources>
+    <string name="start">Start</string>
+    <string name="cancel">Cancel</string>
+    <string name="percent">%1$d%%</string>
+    <string name="app_name">AsyncTask</string>
+    <style name="AppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:colorAccent">#006C61</item>
+        <item name="android:windowBackground">#F5F8F8</item>
+        <item name="android:fontFamily">sans</item>
+    </style>
+</resources>

@@ -1,0 +1,9 @@
+<resources>
+    <string name="open_day">Открыть %1$s</string>
+    <string name="app_name">Мой календарь</string>
+    <style name="AppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:colorAccent">#006C61</item>
+        <item name="android:windowBackground">#F5F8F8</item>
+        <item name="android:fontFamily">sans</item>
+    </style>
+</resources>
